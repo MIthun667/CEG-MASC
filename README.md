@@ -239,3 +239,7 @@ The paper is under preparation. The citation will be added here after publicatio
 ## Acknowledgments
 
 We thank the authors of [TomBERT](https://github.com/jefferyYu/TomBERT) for the dataset splits and images, the authors of [CORSA](https://github.com/Liuxj-Anya/CORSA) for the relevance annotations, and the developers of [Qwen2.5-VL](https://github.com/QwenLM/Qwen2.5-VL) and [DeBERTa](https://github.com/microsoft/DeBERTa).
+
+## License
+
+The code and results in this repository are released under the [MIT License](LICENSE). The tweet photo in the architecture figure, the datasets, the relevance annotations and the pre-trained models are not covered by it and keep their own terms.
