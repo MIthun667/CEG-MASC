@@ -234,7 +234,16 @@ New training runs can differ slightly from the reported scores because GPU opera
 
 ## Citation
 
-The paper is under preparation. The citation will be added here after publication.
+If you use this code or these results, please cite this repository:
+
+```bibtex
+@misc{hossain2026ceg,
+  author       = {Hossain, Md. Mithun},
+  title        = {When Does the Image Help? Counterfactual Evidence Gating for Multimodal Aspect Sentiment Classification},
+  year         = {2026},
+  howpublished = {\url{https://github.com/MIthun667/CEG-MASC}}
+}
+```
 
 ## Acknowledgments
 
